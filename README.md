@@ -1,3 +1,5 @@
+[![Open In Colab](https://colab.research.google.com)](https://colab.research.google.com)
+
 # AI-Based-Anomaly-Detection-and-Autonomous-Decision-Support-System-for-Deep-Space-Mission
 ## 📖 Project Overview
 This project focuses on detecting anomalies in aircraft engine sensor data using machine learning and Artificial Intelligence. The NASA CMAPSS dataset is used for analysis.
